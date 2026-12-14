@@ -10,7 +10,7 @@
 
 | Variable | Qué es |
 |---|---|
-| `G1`, `G2`, `G3` | Calificación del 1.er periodo, del 2.º periodo y final (escala 0–20; se aprueba con 10) |
+| `G1`, `G2`, `G3` | Calificación del 1.er periodo, del 2.º periodo y final (escala 0–20, se aprueba con 10) |
 | `materia` | Matemáticas o Portugués (la agrego al unir los dos archivos) |
 | `failures` | Materias reprobadas en cursos anteriores |
 | `absences` | Número de faltas |
@@ -19,6 +19,6 @@
 | `Medu`, `Fedu` | Escolaridad de la mamá y del papá |
 | `school`, `sex`, `age`, `address` | Escuela, sexo, edad y zona (urbana o rural) |
 
-**Variables que no usaré:** consumo de alcohol (`Dalc`, `Walc`), salud (`health`) y noviazgo (`romantic`). No hacen falta para la pregunta y son datos personales delicados; la salud es un dato sensible.
+**Variables que no usaré:** consumo de alcohol (`Dalc`, `Walc`), salud (`health`) y noviazgo (`romantic`). No hacen falta para la pregunta y son datos personales delicados, la salud es un dato sensible.
 
 **¿A quién le sirve?:** a la dirección académica de una preparatoria. La decisión que apoya es a qué alumnos dar seguimiento y tutoría desde el primer periodo, según las características que más presentes están en los alumnos que reprueban.

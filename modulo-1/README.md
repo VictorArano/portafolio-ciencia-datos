@@ -13,7 +13,7 @@
 - **Fuente:** *Student Performance* (Cortez, 2008), UCI Machine Learning Repository, licencia CC BY 4.0. Archivos originales en [`datos/`](datos/).
 - **Periodo:** ciclo escolar 2005-2006, dos escuelas públicas de Portugal.
 - **Filas:** 1,044 registros alumno-materia (395 de Matemáticas y 649 de Portugués), unidos en una sola tabla de Excel.
-- **Variables:** calificaciones del primer periodo, del segundo y final (escala 0–20; se aprueba con 10), materias reprobadas antes, horas de estudio, faltas, apoyo escolar y escolaridad y trabajo de los padres. Quité alcohol, salud y noviazgo.
+- **Variables:** calificaciones del primer periodo, del segundo y final (escala 0–20, se aprueba con 10), materias reprobadas antes, horas de estudio, faltas, apoyo escolar y escolaridad y trabajo de los padres. Quité alcohol, salud y noviazgo.
 
 Ver [05 · Datos ordenados](05-datos-ordenados.md).
 
@@ -29,10 +29,10 @@ Ver [06 · Funciones de Excel](06-funciones-excel.md) y [07 · Tablas dinámicas
 
 ## Hallazgos
 
-**La gran idea:** casi dos de cada tres alumnos que reprueban el primer periodo terminan reprobando la materia; si les damos tutoría desde ese momento, junto con quienes ya traen materias reprobadas, podemos bajar la reprobación, que hoy es de 22 %.
+**La gran idea:** casi dos de cada tres alumnos que reprueban el primer periodo terminan reprobando la materia, si les damos tutoría desde ese momento, junto con quienes ya traen materias reprobadas, podemos bajar la reprobación, que hoy es de 22 %.
 
 - Se reprueba 22 % en general: 33 % en Matemáticas y 15 % en Portugués.
-- 64 % de quienes reprueban el primer periodo reprueban al final; si lo aprueban, solo 5 %.
+- 64 % de quienes reprueban el primer periodo reprueban al final, si lo aprueban, solo 5 %.
 - Quien ya reprobó una materia antes reprueba 48 %, más del triple que quien nunca ha reprobado (15 %).
 
 ![Reprobación final según el primer periodo](img/08-primer-periodo.png)

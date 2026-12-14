@@ -2,7 +2,7 @@
 
 ## Qué aprendí que ya puedo usar en mi trabajo
 
-Empezar por la decisión y la pregunta, no por la herramienta. En la preparatoria y en mi trabajo con KPIs de satisfacción solía abrir los datos primero; ahora empiezo preguntándome qué decisión se va a tomar y quién la toma. También me llevo las reglas para que un gráfico cuente una sola idea: el título dice el hallazgo, gris para el contexto y un color para lo importante.
+Empezar por la decisión y la pregunta, no por la herramienta. En la preparatoria y en mi trabajo con KPIs de satisfacción solía abrir los datos primero, ahora empiezo preguntándome qué decisión se va a tomar y quién la toma. También me llevo las reglas para que un gráfico cuente una sola idea: el título dice el hallazgo, gris para el contexto y un color para lo importante.
 
 ## Qué me costó más y cómo lo resolví
 

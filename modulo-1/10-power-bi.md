@@ -8,9 +8,9 @@ Cargué la tabla `tblAlumnos` desde `proyecto-alumnos.xlsx`. Antes de cargar rev
 
 ![Vista de Tabla con el número de filas](img/10-vista-tabla.png)
 
-## La página «Historia»
+## Los tres visuales
 
-Tres visuales que siguen mi storyboard (actividad 09). En los tres el % de reprobación es una **medida**, para que no se sume por error:
+Hice una página con tres visuales, uno por cada cuadro del storyboard de la actividad 09. En el .pbix la página se llama Historia. El % de reprobación lo calculé con una **medida**, para que Power BI no lo sume:
 
 ```
 % Reprobación = DIVIDE(COUNTROWS(FILTER(tblAlumnos, tblAlumnos[Resultado] = "Reprobado")), COUNTROWS(tblAlumnos))
@@ -19,7 +19,7 @@ Tres visuales que siguen mi storyboard (actividad 09). En los tres el % de repro
 | Cuadro del storyboard | Visual | Título que dice el hallazgo |
 |---|---|---|
 | 1 · Inicio | Tarjeta + columnas por materia | Uno de cada cinco alumnos reprueba, y en Matemáticas, uno de cada tres |
-| 2 · Desarrollo | Columnas: aprobó / reprobó el 1.er periodo | 64 % de quienes reprueban el primer periodo reprueban al final; si lo aprueban, solo 5 % |
+| 2 · Desarrollo | Columnas: aprobó / reprobó el 1.er periodo | 64 % de quienes reprueban el primer periodo reprueban al final, si lo aprueban, solo 5 % |
 | 3 · Desarrollo | Columnas por materias reprobadas antes | Quien ya reprobó una materia antes reprueba más del triple |
 
 ![Página Historia](img/10-historia.png)
